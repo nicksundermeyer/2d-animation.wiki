@@ -1,6 +1,8 @@
 [Anima2D plugin for Unity](https://assetstore.unity.com/packages/essentials/unity-anima2d-79840)  
 [PDF of user guide](https://forum.unity.com/attachments/anima2d-documentationanduserguide-pdf.259374/)
 
+Free plugin for Unity
+
 See `/Unity/Test` for an example project demoing how it works, the scene at `Assets/Examples/Scenes/TRex.unity` is a good demo of the possibilities with the system
 
 Features/Benefits:
